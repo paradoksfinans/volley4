@@ -1,0 +1,100 @@
+[
+ {
+  "code": "GAL",
+  "name": "Galatasaray",
+  "file": "crests/GAL.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50067.png"
+ },
+ {
+  "code": "FEN",
+  "name": "Fenerbahçe",
+  "file": "crests/FEN.png",
+  "source": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png"
+ },
+ {
+  "code": "BJK",
+  "name": "Beşiktaş",
+  "file": "crests/BJK.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50157.png"
+ },
+ {
+  "code": "TS",
+  "name": "Trabzonspor",
+  "file": "crests/TS.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52731.png"
+ },
+ {
+  "code": "VFB",
+  "name": "VfB Stuttgart",
+  "file": "crests/VFB.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50107.png"
+ },
+ {
+  "code": "FCB",
+  "name": "FC Bayern München",
+  "file": "crests/FCB.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50037.png"
+ },
+ {
+  "code": "BVB",
+  "name": "Borussia Dortmund",
+  "file": "crests/BVB.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52758.png"
+ },
+ {
+  "code": "B04",
+  "name": "Bayer Leverkusen",
+  "file": "crests/B04.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50109.png"
+ },
+ {
+  "code": "RMA",
+  "name": "Real Madrid",
+  "file": "crests/RMA.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50051.png"
+ },
+ {
+  "code": "BAR",
+  "name": "FC Barcelona",
+  "file": "crests/BAR.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50080.png"
+ },
+ {
+  "code": "LIV",
+  "name": "Liverpool FC",
+  "file": "crests/LIV.png",
+  "source": "https://crests.football-data.org/64.png",
+  "shirt": "crests/LIV-shirt.png",
+  "shirtSource": "https://img.uefa.com/imgml/TP/teams/logos/240x240/7889.png"
+ },
+ {
+  "code": "ARS",
+  "name": "Arsenal FC",
+  "file": "crests/ARS.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52280.png"
+ },
+ {
+  "code": "INT",
+  "name": "Inter Milan",
+  "file": "crests/INT.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50138.png"
+ },
+ {
+  "code": "ACM",
+  "name": "AC Milan",
+  "file": "crests/ACM.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50058.png"
+ },
+ {
+  "code": "MCI",
+  "name": "Manchester City",
+  "file": "crests/MCI.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52919.png"
+ },
+ {
+  "code": "PSG",
+  "name": "Paris Saint-Germain",
+  "file": "crests/PSG.png",
+  "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52747.png"
+ }
+]
